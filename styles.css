@@ -1,0 +1,61 @@
+/* ---------- General Styling ---------- */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #f4f4f9;
+  color: #333;
+}
+h1, h2 {
+  text-align: center;
+}
+section {
+  margin: 40px 0;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* ---------- Part 1: CSS Animations ---------- */
+/* Button with transition */
+.btn-animate {
+  background: #6200ea;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+.btn-animate:hover {
+  background: #3700b3;
+  transform: scale(1.1);
+}
+
+/* Keyframe Animation */
+.keyframe-box {
+  width: 80px;
+  height: 80px;
+  background: #ff4081;
+  margin: 20px auto;
+  border-radius: 10px;
+  animation: bounce 2s infinite alternate;
+}
+@keyframes bounce {
+  from { transform: translateY(0); }
+  to { transform: translateY(-50px); }
+}
+
+/* ---------- Part 3: CSS + JS Integration ---------- */
+.animated-box {
+  width: 100px;
+  height: 100px;
+  margin: 20px auto;
+  background: #03dac6;
+  border-radius: 10px;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+.animate-active {
+  transform: rotate(360deg) scale(1.2);
+  opacity: 0.5;
+}
